@@ -1,9 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&family=Bitcount+Grid+Double:wght@100..900&family=Fascinate&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
+    font-family: "Alumni Sans Pinstripe", sans-serif;
+    font-size: 1.5rem;
+    background-color: #0b0b0f;
+    /* dark background */
+    color: #ffffff;
+    /* white text */
+    line-height: 1.6;
+}
+
+/* --------------------
+   LAYOUT
+-------------------- */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
     text-align: center;
-    padding: 50px;
+}
+
+footer {
+    max-width: 1000px;
+    margin: 4rem auto 2rem;
+    padding: 2rem 1rem;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* --------------------
+   NAVIGATION
+-------------------- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+nav p {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+nav .menu_icon {
+    width: 28px;
+    cursor: pointer;
+}
+
+/* --------------------
+   HERO SECTION
+-------------------- */
+.profile_picture {
+    display: block;
+    width: 50rem;
+    height: auto;
+    border-radius: 8px;
+    margin: 0 auto 2rem;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+main>p {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
 }
 
 h1 {
-    color: purple;
+    font-family: "Fascinate", system-ui;
+    font-size: clamp(2rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
 }
+
+/* --------------------
+   SECTIONS
+-------------------- */
+section,
+.about,
+.narrative,
+.music-video,
+.commercial,
+.photography {
+    margin-bottom: 4rem;
+}
+
+h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    display: inline-block;
+    padding-bottom: 0.3rem;
+}
+
+/* Flexbox for content blocks */
+.about-box,
+.narrative-box,
+.music-video-box,
+.commercial-box,
+.photography-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.about-details,
+.description,
+.narrative-box>div,
+.music-video-box>div,
+.commercial-box>div,
+.photography-box>div {
+    flex: 1 1 300px;
+    /* equal width blocks */
+    max-width: 4
